@@ -454,7 +454,7 @@ export function AssessmentResultScreen({ clientId, assessmentIndex, onBack, onGu
             <div className="p-4 border-b border-divider bg-slate-50/50 flex justify-between items-center shrink-0">
               <Typography variant="label-micro" className="text-primary font-bold uppercase tracking-wider">Supporting Evidence</Typography>
               <div className="flex items-center gap-1">
-                <Button variant="ghost" size="sm" className="h-7 w-7 p-0 text-slate-400 hover:text-slate-600">
+                <Button variant="ghost" size="sm" className="h-7 w-7 p-0 text-slate-600 hover:text-slate-600">
                   <Copy size={14} />
                 </Button>
                 <Button variant="ghost" size="sm" className="h-7 w-7 p-0 text-primary hover:bg-primary/5" onClick={() => setIsAddEvidenceOpen(true)}>

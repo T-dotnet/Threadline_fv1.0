@@ -32,7 +32,7 @@ export function ListViewTemplate() {
       <div className="p-6 border-b border-divider flex flex-col sm:flex-row justify-between items-center gap-4 bg-slate-50/50">
         <div className="flex items-center gap-4 w-full sm:w-auto">
           <div className="relative flex-1 sm:w-64">
-            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-600" />
             <Input 
               placeholder="Search items..." 
               className="pl-9"

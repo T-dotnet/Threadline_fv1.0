@@ -65,7 +65,7 @@ export function SearchableSelect({
         <span className={cn("truncate", !selectedOption && "text-text-disabled")}>
           {selectedOption ? selectedOption.label : placeholder}
         </span>
-        <ChevronDown size={16} className={cn("text-gray-400 transition-transform duration-200", isOpen && "rotate-180 text-primary")} />
+        <ChevronDown size={16} className={cn("text-slate-600 transition-transform duration-200", isOpen && "rotate-180 text-primary")} />
       </div>
 
       {isOpen && (

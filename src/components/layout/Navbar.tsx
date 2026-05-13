@@ -106,7 +106,7 @@ export function Navbar({
                 if (item === "Playground" && onPlaygroundClick) onPlaygroundClick();
               }}
               className={cn(
-                "px-3 py-1.5 rounded-full text-xs font-bold transition-all",
+                "px-3 py-1.5 rounded-full text-sm font-bold transition-all",
                 item === activeItem 
                   ? "bg-primary-light text-primary" 
                   : "text-text-secondary hover:text-primary hover:bg-gray-50"
@@ -121,7 +121,7 @@ export function Navbar({
           <button 
             onClick={onChangeLogClick}
             className={cn(
-              "px-3 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1.5",
+              "px-3 py-1.5 rounded-full text-sm font-bold transition-all flex items-center gap-1.5",
               activeItem === "Change Log" 
                 ? "bg-primary-light text-primary" 
                 : "text-text-secondary hover:text-primary hover:bg-gray-50"

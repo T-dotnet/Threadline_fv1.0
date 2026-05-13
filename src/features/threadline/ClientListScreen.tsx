@@ -129,7 +129,7 @@ export function ClientListScreen({ onSelectClient }: ClientListScreenProps) {
                     <Typography variant="label-micro" className="text-text-primary uppercase tracking-wider">
                       {h.l}
                     </Typography>
-                    {h.l && h.l !== "Clinicians" && <ChevronDown size={14} className="text-gray-400 group-hover:text-primary transition-colors" />}
+                    {h.l && h.l !== "Clinicians" && <ChevronDown size={14} className="text-slate-600 group-hover:text-primary transition-colors" />}
                   </div>
                 </th>
               ))}

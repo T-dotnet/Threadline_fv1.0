@@ -6,7 +6,7 @@ export interface EntityCardProps {
   key?: React.Key;
   title: React.ReactNode;
   titleClassName?: string;
-  titleVariant?: "h1" | "h2" | "h3" | "body" | "body-sm" | "label-micro" | "mono-label" | "infotext" | "sub";
+  titleVariant?: "h1" | "h2" | "h3" | "h4" | "body" | "body-sm" | "label-micro" | "mono-label" | "infotext" | "sub";
   statusBadge?: React.ReactNode;
   metadata?: { label: string; value: React.ReactNode }[];
   summary?: React.ReactNode;
@@ -19,7 +19,7 @@ export interface EntityCardProps {
 export const EntityCard = React.memo(({
   title,
   titleClassName,
-  titleVariant = "h3",
+  titleVariant = "h4",
   statusBadge,
   metadata = [],
   summary,

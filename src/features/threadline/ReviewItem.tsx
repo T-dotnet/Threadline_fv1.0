@@ -96,7 +96,7 @@ export const ReviewItem: React.FC<ReviewItemProps> = ({
         )}>
           {label}
         </div>
-        <div className="text-[13px] text-slate-500 flex flex-wrap items-center gap-1.5">
+        <div className="text-[13px] text-slate-600 flex flex-wrap items-center gap-1.5">
           {sessionSource && (
             <div className="text-[10px] text-primary font-bold bg-slate-100 px-1.5 py-[1px] rounded uppercase">
               {sessionSource.split(',')[0]}

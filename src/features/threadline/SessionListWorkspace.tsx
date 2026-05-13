@@ -287,7 +287,7 @@ export function SessionDetail({ session, onBack }: { session: any, onBack: () =>
                     ...(evidence.tags?.length ? [{ label: "Clinical Tags", value: (
                       <div className="flex flex-wrap gap-1">
                         {evidence.tags.map((tag: string) => (
-                          <Badge key={tag} variant="soft" className="px-2 py-0.5 text-xs text-slate-500 font-mono">
+                          <Badge key={tag} variant="soft" className="px-2 py-0.5 text-xs text-slate-600 font-mono">
                             {tag}
                           </Badge>
                         ))}
@@ -311,7 +311,7 @@ export function SessionDetail({ session, onBack }: { session: any, onBack: () =>
                   }
                   rightAction={
                     <div className="flex gap-2 items-center">
-                      <button onClick={(e) => { e.stopPropagation(); handleEditEvidenceModal(evidence); }} className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-100 rounded">
+                      <button onClick={(e) => { e.stopPropagation(); handleEditEvidenceModal(evidence); }} className="p-1.5 text-slate-500 hover:text-slate-700 hover:bg-slate-100 rounded">
                         <Edit2 size={14} />
                       </button>
                       <button onClick={(e) => { e.stopPropagation(); setDeleteConfirmId(evidence.id); }} className="p-1.5 text-slate-400 hover:text-red-500 hover:bg-red-50 rounded">

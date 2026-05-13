@@ -184,14 +184,14 @@ const UserJourneyDocumentation = () => {
     <div className="space-y-16">
       <div className="space-y-4">
         <Typography variant="h2" className="text-primary italic tracking-tight">Clinical Decision Loop</Typography>
-        <Typography variant="sub" className="text-slate-500 max-w-3xl">
+        <Typography variant="sub" className="text-slate-600 max-w-3xl">
           The Threadline platform facilitates a strict state-based lifecycle for clinical evidence, ensuring rigorous validation through the transition from raw data to finalized diagnostic reports.
         </Typography>
       </div>
 
       {/* Cognitive Loop Progress */}
       <div className="space-y-6">
-        <Typography variant="label" className="text-slate-400 uppercase tracking-[0.2em] text-[10px] font-bold">The 6-Step Cognitive Loop</Typography>
+        <Typography variant="label" className="text-slate-500 uppercase tracking-[0.2em] text-[10px] font-bold">The 6-Step Cognitive Loop</Typography>
         <div className="flex flex-wrap gap-2">
           {[
             "1. Evidence Review",

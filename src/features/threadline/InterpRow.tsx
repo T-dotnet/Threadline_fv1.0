@@ -32,7 +32,7 @@ export function InterpRow({
       headerAction={editable && !editing && (
         <button 
           onClick={(e) => { e.stopPropagation(); setEditing(true); }} 
-          className="p-1 hover:bg-slate-50 rounded-md transition-colors text-slate-400 hover:text-slate-600 outline-none"
+          className="p-1 hover:bg-slate-50 rounded-md transition-colors text-slate-600 hover:text-slate-600 outline-none"
         >
           <EditIcon size={16} />
         </button>

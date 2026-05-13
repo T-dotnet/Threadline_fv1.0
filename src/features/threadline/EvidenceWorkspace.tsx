@@ -364,7 +364,7 @@ export function EvidenceWorkspace({
             {!flags.FEATURE_HIDE_EVIDENCE_BY_TAG && (
               <div className="flex p-1 bg-gray-200/50 rounded-lg w-full mt-2">
                  <button
-                    className={cn("flex-1 text-xs font-semibold py-1.5 rounded-md transition-all text-center", groupBy === 'source' ? "bg-white text-slate-800 shadow-sm" : "text-slate-500 hover:text-slate-700")}
+                    className={cn("flex-1 text-xs font-semibold py-1.5 rounded-md transition-all text-center", groupBy === 'source' ? "bg-white text-slate-800 shadow-sm" : "text-slate-600 hover:text-slate-700")}
                     onClick={() => {
                         setGroupByUI('source'); 
                         if (activeType === 'tag') {

@@ -186,7 +186,7 @@ export function AddEvidenceTypeModal({
             onClick={() => onSelect(opt.id as any)}
             className="flex items-start gap-4 p-4 text-left bg-white border border-divider rounded-xl hover:border-primary/40 hover:bg-primary/[0.02] transition-all group outline-none"
           >
-            <div className="w-10 h-10 rounded-lg bg-gray-50 flex items-center justify-center text-slate-400 group-hover:bg-primary/5 group-hover:text-primary transition-colors shrink-0">
+            <div className="w-10 h-10 rounded-lg bg-gray-50 flex items-center justify-center text-slate-600 group-hover:bg-primary/5 group-hover:text-primary transition-colors shrink-0">
               <opt.icon size={20} />
             </div>
             <div>
@@ -681,7 +681,7 @@ function DropdownPicker({
       {isOpen && (
         <div className="absolute z-50 w-64 mt-1 bg-white border border-gray-200 rounded-md shadow-lg overflow-hidden animate-in fade-in zoom-in-95 duration-100">
           <div className="p-2 border-b border-gray-100 flex items-center gap-2 bg-gray-50/50">
-            <Search size={12} className="text-gray-400" />
+            <Search size={12} className="text-slate-500" />
             <input 
               autoFocus
               className="w-full bg-transparent text-xs outline-none"

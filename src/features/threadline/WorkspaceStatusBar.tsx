@@ -59,7 +59,7 @@ export function WorkspaceStatusBar({ onNavigate }: WorkspaceStatusBarProps) {
                     </Typography>
                     <button 
                       onClick={openCognitiveLoopModal}
-                      className="bg-transparent border-none p-0 cursor-pointer text-slate-400 flex items-center hover:text-slate-600 transition-colors"
+                      className="bg-transparent border-none p-0 cursor-pointer text-slate-600 flex items-center hover:text-slate-600 transition-colors"
                       title="What is the Cognitive Loop?"
                     >
                       <HelpCircle size={12} />

@@ -20,7 +20,7 @@ export function DetailViewTemplate() {
       {/* Top Header Mockup (outside layout for demo) */}
       <div className="p-4 bg-white border-b border-divider flex items-center justify-between z-10">
         <div className="flex items-center gap-4">
-          <Button variant="ghost" size="icon" className="text-slate-400">
+          <Button variant="ghost" size="icon" className="text-slate-600">
             <ArrowLeft size={18} />
           </Button>
           <Breadcrumbs crumbs={["Entities", "Patient Profiles", "John Archer"]} />

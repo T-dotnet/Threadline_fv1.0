@@ -185,7 +185,7 @@ export function FeatureToggleModal({ isOpen, onClose }: FeatureToggleModalProps)
 
         return (
           <div key={category} className="mb-8 last:mb-0">
-            <div className="flex items-center gap-2 mb-4 text-[12px] font-bold text-slate-400 uppercase tracking-wider">
+            <div className="flex items-center gap-2 mb-4 text-[12px] font-bold text-slate-600 uppercase tracking-wider">
               <span className="text-primary">{CATEGORY_ICONS[category]}</span>
               {category}
             </div>

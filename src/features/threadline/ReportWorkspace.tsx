@@ -252,7 +252,7 @@ export function ReportWorkspace({ onNavigateToAssessments, status }: { onNavigat
 
         {/* 3. Whole-Mind Snapshot */}
         <ReportSection title="Whole-Mind Snapshot" noCollapse>
-           <p className="m-0 mb-2 text-[13px] text-slate-400 italic">A summary of Alexa's emotional, cognitive, physical, social, and environmental functioning.</p>
+           <p className="m-0 mb-2 text-[13px] text-slate-600 italic">A summary of Alexa's emotional, cognitive, physical, social, and environmental functioning.</p>
            <p className="m-0 text-[14px] text-text-secondary leading-relaxed">
              Summary - Alexa appears to be experiencing a mild but noticeable emotional and cognitive load, influenced by worry,
              sleep disturbance, and situational demands. Her functioning remains generally intact, with preserved insight and strong

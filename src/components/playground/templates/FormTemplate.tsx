@@ -28,7 +28,7 @@ export function FormTemplate() {
     <div className="max-w-2xl mx-auto p-12 bg-white rounded-2xl border border-divider shadow-sm my-12">
       <div className="space-y-1 mb-8">
         <Typography variant="h3" className="italic tracking-tight">Entity Configuration</Typography>
-        <Typography variant="body-sm" className="text-slate-500">Configure the primary details for the new clinical subject.</Typography>
+        <Typography variant="body-sm" className="text-slate-600">Configure the primary details for the new clinical subject.</Typography>
       </div>
 
       <form className="space-y-6">
@@ -89,7 +89,7 @@ export function FormTemplate() {
           />
           <div className="space-y-1">
             <Label htmlFor="consent" className="cursor-pointer">Patient Consent Verified</Label>
-            <p className="text-[11px] text-slate-400 italic leading-relaxed">
+            <p className="text-[11px] text-slate-500 italic leading-relaxed">
               By checking this box, you confirm that physical or digital consent forms have been received and verified for this patient profile.
             </p>
           </div>

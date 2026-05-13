@@ -89,7 +89,7 @@ export function ChangeLogWorkspace() {
   const getEntityIcon = (type: ChangeLogEntry["entityType"]) => {
     switch (type) {
       case "session":
-        return <Clock size={16} className="text-slate-400" />;
+        return <Clock size={16} className="text-slate-600" />;
       case "assessment":
         return <FileText size={16} className="text-slate-400" />;
       case "client":

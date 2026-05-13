@@ -31,7 +31,7 @@ export function FileTypeBadge({ type, className, showIcon = true }: FileTypeBadg
 
   return (
     <div className={cn("flex items-center gap-1.5 text-text-secondary font-medium", className)}>
-      {showIcon && <Icon size={12} className="text-slate-400" />}
+      {showIcon && <Icon size={12} className="text-slate-600" />}
       <span className="text-[11px] font-bold uppercase tracking-wider">{type}</span>
     </div>
   );

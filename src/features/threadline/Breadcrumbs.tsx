@@ -8,7 +8,7 @@ export function Breadcrumbs({ crumbs }: { crumbs: string[] }) {
           <span className={`transition-opacity duration-200 ${i < crumbs.length - 1 ? "cursor-pointer opacity-70 hover:opacity-100" : "cursor-default"}`}>
             {crumb}
           </span>
-          {i < crumbs.length - 1 && <span className="text-slate-400 text-[13px]">/</span>}
+          {i < crumbs.length - 1 && <span className="text-slate-600 text-[13px]">/</span>}
         </span>
       ))}
     </div>

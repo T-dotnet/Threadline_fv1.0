@@ -178,7 +178,7 @@ export function Accordion({ title, children, defaultOpen = true }: { title: stri
         onClick={() => setOpen(o => !o)} 
         className="flex justify-between items-center w-full bg-transparent border-none cursor-pointer p-0 gap-4 group"
       >
-        <span className="text-xl font-medium text-[#0f172a] tracking-tight text-left leading-relaxed">{title}</span>
+        <span className="text-sm font-semibold text-[#0f172a] tracking-tight text-left leading-relaxed">{title}</span>
         {open ? <ChevronUp size={24} className="text-[#0f172a] shrink-0" /> : <ChevronDown size={24} className="text-[#0f172a] shrink-0" />}
       </button>
       <AnimatePresence>

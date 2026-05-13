@@ -33,7 +33,7 @@ export function WorkspaceTemplate() {
                 Intake Review
               </div>
               <div className="pl-6 space-y-1 mt-2">
-                <div className="text-[11px] text-slate-500 font-medium py-1 px-2 hover:bg-slate-100 rounded cursor-pointer flex items-center justify-between">
+                <div className="text-[11px] text-slate-600 font-medium py-1 px-2 hover:bg-slate-100 rounded cursor-pointer flex items-center justify-between">
                   Identity Details
                   <CheckCircle2 size={12} className="text-success" />
                 </div>
@@ -44,7 +44,7 @@ export function WorkspaceTemplate() {
               </div>
             </div>
             
-            <div className="flex items-center gap-2 px-3 py-2 text-slate-400 font-bold text-xs uppercase tracking-widest cursor-pointer hover:bg-slate-100 rounded-lg transition-colors">
+            <div className="flex items-center gap-2 px-3 py-2 text-slate-500 font-bold text-xs uppercase tracking-widest cursor-pointer hover:bg-slate-100 rounded-lg transition-colors">
               <MessageSquare size={14} />
               Session Transcript
             </div>

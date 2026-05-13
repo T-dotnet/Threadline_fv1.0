@@ -73,7 +73,7 @@ export function CoverageSidebar({ onClose, onDimensionClick, units }: CoverageSi
                         <CheckCircle2 size={22} className="text-[#8BC34A]" />
                       ) : (
                         <div className="w-6 h-6 rounded border border-slate-300 flex items-center justify-center">
-                          <Plus size={14} className="text-slate-500" />
+                          <Plus size={14} className="text-slate-600" />
                         </div>
                       )}
                     </div>

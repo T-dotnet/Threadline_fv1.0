@@ -46,7 +46,7 @@ export const ThreadlineNavbar: React.FC<ThreadlineNavbarProps> = ({
         <div className="w-9 h-9 rounded-full bg-[#06302c] text-white flex items-center justify-center text-[13px] font-medium border-2 border-white shadow-sm">
           OP
         </div>
-        <ChevronDown size={20} className="text-slate-400" />
+        <ChevronDown size={20} className="text-slate-600" />
       </div>
     </nav>
   );

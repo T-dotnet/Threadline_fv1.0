@@ -227,7 +227,7 @@ export function DocumentDetailsScreen({
           <div key={i} className="pl-4 border-l-2 border-slate-200 italic my-2">
             <Typography
               variant="body"
-              className="text-slate-500 text-[14px]"
+              className="text-slate-600 text-[14px]"
               dangerouslySetInnerHTML={{ __html: formattedLine.substring(2) }}
             />
           </div>
@@ -425,7 +425,7 @@ export function DocumentDetailsScreen({
 
               <div className="relative">
                 <Search
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
+                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500"
                   size={14}
                 />
                 <Input

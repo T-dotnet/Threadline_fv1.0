@@ -27,7 +27,7 @@ export function TabBar({ tabs, active, onSelect, badges = {} }: TabBarProps) {
             {tab}
             {(badges[tab] ?? 0) > 0 && (
               <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full min-w-[16px] text-center ${
-                active === tab ? "bg-[#06302c] text-white" : "bg-slate-200 text-slate-500"
+                active === tab ? "bg-[#06302c] text-white" : "bg-slate-200 text-slate-600"
               }`}>
                 {badges[tab]}
               </span>

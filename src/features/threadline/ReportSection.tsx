@@ -22,7 +22,7 @@ export const ReportSection: React.FC<ReportSectionProps> = ({
       headerAction={(
         <>
           {reviewBadge}
-          <button className="p-1 hover:bg-slate-50 rounded-md transition-colors text-slate-400 hover:text-slate-600">
+          <button className="p-1 hover:bg-slate-50 rounded-md transition-colors text-slate-600 hover:text-slate-600">
             <EditIcon size={16} />
           </button>
         </>

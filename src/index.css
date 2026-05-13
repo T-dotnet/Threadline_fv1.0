@@ -27,9 +27,9 @@
   --color-gray-light: #f0efef;
   
   /* Text & Border */
-  --color-text-primary: #0f172a;
-  --color-text-secondary: rgba(15,23,42,0.6);
-  --color-divider: rgba(0,0,0,0.12);
+  --color-text-primary: #020617;
+  --color-text-secondary: #334155;
+  --color-divider: #e2e8f0;
   
   /* Workspace */
   --color-workspace-bg: #fcfcfc;

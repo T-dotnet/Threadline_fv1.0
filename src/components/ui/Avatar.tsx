@@ -30,7 +30,7 @@ const Avatar = React.forwardRef<HTMLDivElement, AvatarProps>(
         {src ? (
           <img src={src} alt={alt} className="aspect-square h-full w-full object-cover" />
         ) : (
-          <div className="flex h-full w-full items-center justify-center font-medium text-slate-500 uppercase">
+          <div className="flex h-full w-full items-center justify-center font-medium text-slate-600 uppercase">
             {fallback || alt?.charAt(0) || "U"}
           </div>
         )}
