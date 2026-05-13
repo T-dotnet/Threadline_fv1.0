@@ -67,7 +67,7 @@ import { ConflictResolutionModal } from "./modals/ConflictResolutionModal";
 import { CreateSessionModal } from "./modals/CreateSessionModal";
 import { StartAssessmentModal } from "./modals/StartAssessmentModal";
 import { UploadDocumentModal } from "./modals/UploadDocumentModal";
-import { EntityCard } from "./components";
+import { EntityCard } from "./EntityCard";
 
 import { EvidenceWorkspaceCTAs } from "./EvidenceWorkspaceCTAs";
 
@@ -671,8 +671,6 @@ export function EvidenceWorkspace({
         allFindingsPool={allEvidenceFindingsPool}
         groupBy={groupBy}
         onSave={(data) => {
-          console.log("EvidenceWorkspace: Modified item", data);
-          
           if (isAddMode) {
             const newId = `new-${addEvidenceType}-${Date.now()}`;
             const newItem = {

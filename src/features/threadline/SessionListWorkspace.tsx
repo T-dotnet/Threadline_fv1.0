@@ -29,7 +29,9 @@ import { MOCK_CLIENT_DATA, MOCK_CLIENTS } from "./mockData";
 
 import { SectionHeader } from "../../components/shared/SectionHeader";
 import { StatusBadge } from "../../components/shared/StatusBadge";
-import { EntityCard, TabBar, DetailViewLayout } from "./components";
+import { EntityCard } from "./EntityCard";
+import { TabBar } from "./TabBar";
+import { DetailViewLayout } from "./components/DetailViewLayout";
 import { 
   Button, 
   Card, 

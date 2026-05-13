@@ -18,19 +18,19 @@ export interface ReviewItemProps {
   noStrike?: boolean;
 }
 
-export const ReviewItem: React.FC<ReviewItemProps> = ({ 
-  label, 
-  score, 
-  active = false, 
-  deferred = false, 
-  accepted = false, 
-  rejected = false, 
-  hasConflict = false, 
-  onClick, 
-  type, 
-  sessionSource, 
-  noStrike = false 
-}) => {
+export const ReviewItem = React.memo(function ReviewItem({
+  label,
+  score,
+  active = false,
+  deferred = false,
+  accepted = false,
+  rejected = false,
+  hasConflict = false,
+  onClick,
+  type,
+  sessionSource,
+  noStrike = false
+}: ReviewItemProps) {
   const { flags } = useFeatureFlags();
   const isDeferredActive = active && deferred;
   const isAcceptedActive = active && accepted;
@@ -121,4 +121,4 @@ export const ReviewItem: React.FC<ReviewItemProps> = ({
       </div>
     </div>
   );
-}
+});

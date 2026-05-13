@@ -27,7 +27,8 @@ import {
   Input,
   Modal,
 } from "../../components/ui";
-import { EntityCard, DetailViewLayout } from "./components";
+import { EntityCard } from "./EntityCard";
+import { DetailViewLayout } from "./components/DetailViewLayout";
 import { StatusBadge } from "../../components/shared/StatusBadge";
 import { CreateClinicalEvidenceModal } from "./Modals";
 import { cn } from "../../lib/utils";

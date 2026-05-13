@@ -7,7 +7,7 @@ import { StatusBadge } from "../../components/shared/StatusBadge";
 import { FileTypeBadge } from "../../components/shared/FileTypeBadge";
 import { EmptyState } from "../../components/shared/EmptyState";
 import { WorkspaceLayout } from "../../components/layout/WorkspaceLayout";
-import { EntityCard } from "./components";
+import { EntityCard } from "./EntityCard";
 import { Button } from "../../components/ui";
 import { cn } from "../../lib/utils";
 

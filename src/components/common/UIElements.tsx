@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { CSSProperties, ReactNode, useState } from "react";
+import React, { CSSProperties, ReactNode, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ChevronDown, ChevronUp, X, Check } from "lucide-react";
 import { COLORS, STATUS_COLORS, GUIDELINE_COLORS } from "../../constants";
@@ -17,7 +17,7 @@ export function Icon({ d, size = 20, color = "currentColor", className = "", sty
   );
 }
 
-export function StatusChip({ status, center }: { status: string; center?: boolean; [key: string]: any }) {
+export function StatusChip({ status, center }: { status: string; center?: boolean }) {
   const { bg, c } = STATUS_COLORS[status] || { bg: COLORS.GL, c: COLORS.GM };
   return (
     <span 
@@ -29,20 +29,19 @@ export function StatusChip({ status, center }: { status: string; center?: boolea
   );
 }
 
-export function GlChip({ label, ...props }: { label: string; [key: string]: any }) {
+export function GlChip({ label }: { label: string }) {
   const { bd, c } = GUIDELINE_COLORS[label] || { bd: COLORS.GM, c: COLORS.GM };
   return (
-    <span 
+    <span
       className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border whitespace-nowrap"
       style={{ borderColor: bd, color: c }}
-      {...props}
     >
       {label}
     </span>
   );
 }
 
-export function DUChip({ status, ...props }: { status: string; [key: string]: any }) {
+export function DUChip({ status }: { status: string }) {
   const isSls = status === "Active";
   const isStaged = status === "Staged";
   
@@ -73,7 +72,7 @@ export function Toggle({ checked, onChange, label }: { checked: boolean; onChang
   );
 }
 
-export function FilterChip({ label, onRemove }: { label: string; onRemove: (e: any) => void; [key: string]: any }) {
+export function FilterChip({ label, onRemove }: { label: string; onRemove: (e: React.MouseEvent) => void }) {
   return (
     <span className="inline-flex items-center gap-1 bg-black/5 rounded-full pl-2.5 pr-1 py-0.5 text-xs text-[#0f172a] whitespace-nowrap">
       {label.length > 20 ? label.slice(0, 20) + "…" : label}

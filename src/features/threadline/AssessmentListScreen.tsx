@@ -222,10 +222,7 @@ function AssessmentListScreenContent({ clientId, onBack }: { clientId: string, o
         isOpen={isStartAssessmentModalOpen}
         onClose={() => setIsStartAssessmentModalOpen(false)}
         clientId={clientId}
-        onStart={(assessment) => {
-          console.log("Starting assessment:", assessment);
-          // In a real app we would add this to the client's assessments list
-        }}
+        onStart={() => {}}
       />
 
       {!hideNavigation && (

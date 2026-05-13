@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { InterpRow, EntityCard } from "./components";
+import { InterpRow } from "./InterpRow";
+import { EntityCard } from "./EntityCard";
 import { DataPoint } from "../../components/ui";
 import { 
   Download as DownloadIcon, 

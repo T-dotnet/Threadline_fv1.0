@@ -12,7 +12,6 @@ export interface AssessmentCardProps {
   status: string;
   onViewResult: () => void;
   onShare?: () => void;
-  key?: React.Key;
   date?: string;
   description?: string;
   notes?: string;
@@ -22,7 +21,7 @@ export interface AssessmentCardProps {
   descriptor?: string;
 }
 
-export function AssessmentCard({ 
+export const AssessmentCard = React.memo(function AssessmentCard({
   title, 
   subtitle, 
   status, 
@@ -146,4 +145,4 @@ export function AssessmentCard({
       )}
     </EntityCard>
   );
-}
+});
