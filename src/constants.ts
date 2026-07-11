@@ -37,26 +37,6 @@ export const GUIDELINE_COLORS: Record<string, { bd: string; c: string }> = {
   "ICD-11": { bd: COLORS.IM, c: COLORS.IM },
 };
 
-// ─── Icon Paths ──────────────────────────────────────────────────────────────
-export const ICON_PATHS = {
-  chevD: "M7 10l5 5 5-5z",
-  chevL: "M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z",
-  chevR: "M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",
-  chevU: "M7 14l5-5 5 5z",
-  sortD: "M7 10l5 5 5-5z",
-  sortU: "M7 14l5-5 5 5z",
-  add: "M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z",
-  close: "M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z",
-  info: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z",
-  ext: "M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z",
-  doc: "M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z",
-  search: "M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z",
-  check: "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
-  grid: "M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z",
-  checkCircle: "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z",
-  warning: "M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z",
-};
-
 // ─── Static Data ─────────────────────────────────────────────────────────────
 export const ALL_CONDITIONS: Condition[] = [
   { id:1,  name:"Anorexia Nervosa",                                       category:"Feeding & Eating",               code:"6B80", guideline:"DSM-5-TR", status:"Approved",   updated:"Jan 3, 2026 – 8:00 AM",  population:"All Ages",       reviewer:"Dr. Sarah Chen",   overview:"A serious eating disorder characterised by an abnormally low body weight, intense fear of gaining weight, and a distorted perception of weight.",                                         refs:["DSM-5-TR Official Criteria","Clinical Practice Guidelines for Eating Disorders"] },

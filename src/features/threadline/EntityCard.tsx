@@ -3,7 +3,6 @@ import { Typography, BaseCard, CardContent, DataPoint } from '../../components/u
 import { cn } from '../../lib/utils';
 
 export interface EntityCardProps {
-  key?: React.Key;
   title: React.ReactNode;
   titleClassName?: string;
   titleVariant?: "h1" | "h2" | "h3" | "h4" | "body" | "body-sm" | "label-micro" | "mono-label" | "infotext" | "sub";

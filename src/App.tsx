@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState } from "react";
+import { useState, useCallback, useMemo } from "react";
 import { Routes, Route, useNavigate, useLocation, Navigate, useParams } from "react-router-dom";
 import { AnimatePresence, motion } from "motion/react";
 import { X as CloseIcon } from "lucide-react";
@@ -51,27 +51,29 @@ function AppContent() {
   const [isAdminView, setIsAdminView] = useState(false);
   const [isDebugMinimized, setIsDebugMinimized] = useState(true);
 
-  const handleCreateCondition = (data: { name: string; category: string; guideline: string }) => {
-    const newCondition: Condition = {
-      id: Math.max(...conditions.map(c => c.id), 0) + 1,
-      name: data.name,
-      category: data.category,
-      guideline: data.guideline,
-      code: "NEW",
-      status: "Draft",
-      updated: new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + " – " + new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
-      population: "N/A",
-      reviewer: "Current User",
-      overview: "Newly created condition guideline.",
-      refs: []
-    };
-    setConditions([newCondition, ...conditions]);
-  };
+  const handleCreateCondition = useCallback((data: { name: string; category: string; guideline: string }) => {
+    setConditions(prev => {
+      const newCondition: Condition = {
+        id: Math.max(...prev.map(c => c.id), 0) + 1,
+        name: data.name,
+        category: data.category,
+        guideline: data.guideline,
+        code: "NEW",
+        status: "Draft",
+        updated: new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) + " – " + new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
+        population: "N/A",
+        reviewer: "Current User",
+        overview: "Newly created condition guideline.",
+        refs: []
+      };
+      return [newCondition, ...prev];
+    });
+  }, []);
 
-  const getActiveItem = () => {
+  const activeItem = useMemo(() => {
     const path = location.pathname;
     const segments = [
-      'Conditions', 'Clients', 'Patients', 'Sessions', 
+      'Conditions', 'Clients', 'Patients', 'Sessions',
       'Assessments', 'Documents', 'Resources', 'Users', 'Playground',
       'Changelog'
     ];
@@ -79,7 +81,7 @@ function AppContent() {
       if (path.startsWith(`/${seg.toLowerCase()}`)) return seg === 'Changelog' ? 'Change Log' : seg;
     }
     return 'Clients';
-  };
+  }, [location.pathname]);
 
   const isPlayground = location.pathname === '/playground';
 
@@ -137,7 +139,7 @@ function AppContent() {
             params.set("modal", "add_evidence");
             navigate({ search: params.toString() });
           }}
-          activeItem={getActiveItem()}
+          activeItem={activeItem}
           isAdminView={isAdminView}
         />
       )}

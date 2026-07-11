@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, { createContext, useContext, useState, useEffect, useCallback, useMemo } from "react";
 
 export type FeatureFlags = {
   FEATURE_CLIENT_STATUS_BADGES: boolean;
@@ -88,39 +88,43 @@ export function FeatureToggleProvider({ children }: { children: React.ReactNode 
     localStorage.setItem("feature_flags", JSON.stringify(flags));
   }, [flags]);
 
-  const activeCount = Object.values(flags).filter(Boolean).length;
+  const activeCount = useMemo(() => Object.values(flags).filter(Boolean).length, [flags]);
 
-  const setFlag = (key: keyof FeatureFlags, value: boolean) => {
+  const setFlag = useCallback((key: keyof FeatureFlags, value: boolean) => {
     setFlags((prev) => {
       const next = { ...prev, [key]: value };
-      
-      // Enforce dependencies for FEATURE_SINGLE_HYPOTHESIS
       if (key === "FEATURE_SINGLE_HYPOTHESIS" && value === true) {
         next.FEATURE_HYPOTHESIS_FRAMING_PROMPT = false;
         next.FEATURE_UNCERTAINTY_INDICATOR = false;
         next.FEATURE_DOCUMENT_COMPLETENESS_GATE = false;
       }
-      
       return next;
     });
-  };
+  }, []);
 
-  const setAllFlags = (value: boolean) => {
+  const setAllFlags = useCallback((value: boolean) => {
     setFlags((prev) => {
-      const newFlags = { ...prev };
-      Object.keys(newFlags).forEach((key) => {
-        (newFlags as any)[key] = value;
-      });
-      return newFlags;
+      const entries = Object.keys(prev) as (keyof FeatureFlags)[];
+      return entries.reduce((acc, key) => ({ ...acc, [key]: value }), {} as FeatureFlags);
     });
-  };
+  }, []);
 
-  const resetToDefaults = () => {
+  const resetToDefaults = useCallback(() => {
     setFlags(DEFAULT_FLAGS);
-  };
+  }, []);
+
+  const contextValue = useMemo(() => ({
+    flags, setFlag, setAllFlags, resetToDefaults, activeCount,
+    activeAssessmentId, setActiveAssessmentId,
+    activeClientId, setActiveClientId,
+    useGroupedTabs, setUseGroupedTabs
+  }), [
+    flags, setFlag, setAllFlags, resetToDefaults, activeCount,
+    activeAssessmentId, activeClientId, useGroupedTabs
+  ]);
 
   return (
-    <FeatureToggleContext.Provider value={{ flags, setFlag, setAllFlags, resetToDefaults, activeCount, activeAssessmentId, setActiveAssessmentId, activeClientId, setActiveClientId, useGroupedTabs, setUseGroupedTabs }}>
+    <FeatureToggleContext.Provider value={contextValue}>
       {children}
     </FeatureToggleContext.Provider>
   );

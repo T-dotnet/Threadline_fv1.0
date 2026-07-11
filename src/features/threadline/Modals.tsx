@@ -74,7 +74,6 @@ export function GlobalModals() {
   };
 
   const handleSave = (updatedData: any) => {
-    console.log("Saving item changes:", updatedData);
     // In a real app, we would call a service to update the item
     setShowToast(true);
     closeModal(); // Close the modal immediately
@@ -125,7 +124,6 @@ export function GlobalModals() {
             isOpen={modalType === "create_session"}
             onClose={closeModal}
             onSessionCreate={(info) => {
-              console.log("Session created:", info);
               handleSave({ type: 'session', ...info });
             }}
           />
@@ -133,7 +131,6 @@ export function GlobalModals() {
             isOpen={modalType === "start_assessment"}
             onClose={closeModal}
             onStart={(assessment) => {
-              console.log("Assessment started:", assessment);
               handleSave({ type: 'assessment', ...assessment });
             }}
           />
@@ -141,7 +138,6 @@ export function GlobalModals() {
             isOpen={modalType === "upload_document"}
             onClose={closeModal}
             onUpload={(doc) => {
-              console.log("Document uploaded:", doc);
               handleSave({ type: 'document', ...doc });
             }}
           />
@@ -149,7 +145,7 @@ export function GlobalModals() {
             isOpen={modalType === "skip"} 
             onClose={closeModal} 
             item={mockItem} 
-            onConfirm={() => console.log("Confirmed skip")} 
+            onConfirm={() => {}}
           />
           <CognitiveLoopModal 
             isOpen={modalType === "cognitive_loop"} 
@@ -220,7 +216,6 @@ export function ModifyModal({
   groupBy?: 'source' | 'tag'
 }) {
   const pool = allFindingsPool || GLOBAL_FINDINGS_POOL;
-  console.log("ModifyModal item:", item);
   if (!item && !isAddMode) return null;
   
   // Create a default item for add mode if none provided

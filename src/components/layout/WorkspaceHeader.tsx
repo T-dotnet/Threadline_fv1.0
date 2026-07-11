@@ -12,7 +12,7 @@ import { cn } from "../../lib/utils";
 interface WorkspaceHeaderProps {
   title: string;
   subtitle: string;
-  status: any;
+  status: string;
   onBack?: () => void;
   actions?: React.ReactNode;
   alerts?: React.ReactNode;

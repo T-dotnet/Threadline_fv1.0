@@ -136,7 +136,7 @@ export function WorkspaceAlertsProvider({ children }: { children: ReactNode }) {
     clearAlerts();
     
     if (flags.FEATURE_WORKSPACE_ALERTS_CONTEXT) {
-      const clientData = activeClientId ? (MOCK_CLIENT_DATA as any)[activeClientId] : null;
+      const clientData = activeClientId ? MOCK_CLIENT_DATA[activeClientId] ?? null : null;
       
       if (clientData) {
         setConflicts(clientData.conflicts || []);
@@ -149,11 +149,14 @@ export function WorkspaceAlertsProvider({ children }: { children: ReactNode }) {
 
         setLowConfidenceMappings(
           evidenceToUse
-            .filter((i: any) => {
-               const s = i.score || "0";
-               return !isNaN(parseFloat(s)) && parseFloat(s) < FEATURE_CONFIDENCE_THRESHOLD;
+            .filter((i) => {
+              const s = (i as { score?: string }).score ?? "0";
+              return !isNaN(parseFloat(s)) && parseFloat(s) < FEATURE_CONFIDENCE_THRESHOLD;
             })
-            .map((i: any) => ({ id: i.label || i.type, label: i.label || i.type, confidence: parseFloat(i.score || "0") }))
+            .map((i) => {
+              const item = i as { score?: string; label?: string; type?: string };
+              return { id: item.label ?? item.type ?? "", label: item.label ?? item.type ?? "", confidence: parseFloat(item.score ?? "0") };
+            })
         );
       } else {
         // Fallback for legacy behavior if no specific client data found

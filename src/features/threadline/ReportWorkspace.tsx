@@ -7,7 +7,7 @@ import { useFeatureFlags } from "../../contexts/FeatureToggleContext";
 import { useWorkspaceAlerts } from "../../contexts/WorkspaceAlertsContext";
 
 import { AssessmentGate } from "./AssessmentGate";
-import { ReportSection } from "./components";
+import { ReportSection } from "./ReportSection";
 import { ProgressBanner } from "./components/ProgressBanner";
 import { WorkspaceLayout } from "../../components/layout/WorkspaceLayout";
 import { Modal, Button, Typography, DataPoint } from "../../components/ui";

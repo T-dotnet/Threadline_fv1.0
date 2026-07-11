@@ -36,6 +36,8 @@ const STATUS_META = {
   'evidence': { label: 'Evidence', variant: 'warning' as const, icon: Clock },
 };
 
+type StatusKey = keyof typeof STATUS_META;
+
 interface StatusBadgeProps {
   status: string;
   label?: string;
@@ -43,12 +45,11 @@ interface StatusBadgeProps {
   showIcon?: boolean;
   onClick?: () => void;
   style?: React.CSSProperties;
-  key?: any;
 }
 
 export function StatusBadge({ status, label, className, showIcon = true, onClick, style }: StatusBadgeProps) {
   const normalizedStatus = status.toLowerCase().replace(/\s+/g, '-');
-  const config = (STATUS_META as any)[normalizedStatus] || STATUS_META['not-started'];
+  const config = STATUS_META[normalizedStatus as StatusKey] ?? STATUS_META['not-started'];
   const Icon = config.icon;
 
   return (

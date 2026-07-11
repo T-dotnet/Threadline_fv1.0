@@ -2,28 +2,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-export interface ChangeLogEntry {
-  id: string;
-  timestamp: string;
-  user: {
-    name: string;
-    role: string;
-    avatar?: string;
-  };
-  entityType: 'session' | 'assessment' | 'evidence' | 'client' | 'criteria' | 'nextstep';
-  entityName: string;
-  action: 'create' | 'modify' | 'status_change' | 'share' | 'delete';
-  summary: string;
-  details?: {
-    reason?: string;
-    changes?: {
-      field: string;
-      oldValue: string;
-      newValue: string;
-    }[];
-    metadata?: Record<string, any>;
-  };
-}
+export type { ChangeLogEntry } from "../../types";
+import type { ChangeLogEntry } from "../../types";
 
 export const MOCK_CHANGE_LOG: ChangeLogEntry[] = [
   {

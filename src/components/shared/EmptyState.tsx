@@ -4,12 +4,12 @@
  */
 
 import * as React from "react";
-import { LucideIcon } from "lucide-react";
+import { type LucideIcon } from "lucide-react";
 import { Button, Typography } from "../ui";
 import { cn } from "../../lib/utils";
 
 interface EmptyStateProps {
-  icon: any;
+  icon: LucideIcon;
   title: string;
   description: string;
   actionLabel?: string;
